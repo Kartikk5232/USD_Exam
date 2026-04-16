@@ -1,0 +1,18 @@
+/* Button specific styles (most handled by index.css utility classes, but putting specific overrides here if needed) */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--surface-color);
+  color: var(--text-main);
+  transition: all var(--transition-fast);
+  border: 1px solid var(--surface-border);
+}
+
+.btn-icon:hover {
+  background: var(--surface-border);
+  transform: scale(1.05);
+}
